@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: black;
+        }
+        .a_box{
+            width: 400px;
+            height: 400px;
+            margin: 50px auto;
+            text-align: center;
+        }
+    </style>
+    <script>
+        //function defination
+        function clickMe(state){
+        //    alert("ok")
+        // object.member ,member.member.member
+        document.body.style.backgroundColor="yellow";
+        /*
+
+         condition checking  syntax
+        if(condition){
+            //ture
+        }else{
+            //false
+        }
+        */
+       if(state == 'on'){
+        //ture
+            document.body.style.backgroundColor="yellow";
+            // object.member
+            //object.function();
+            //object.method();
+            document.getElementById('myimg').setAttribute('src',"img/bulb2.png");
+       }else{
+        // false
+            document.body.style.backgroundColor="black";
+            document.getElementById('myimg').setAttribute('src',"img/bulb1.png");
+       }
+
+
+        }
+
+
+
+    </script>
+</head>
+<body>
+    <div class="a_box">
+        <img id="myimg" width="200" src="img/bulb1.png" alt="">
+        <br>
+        <button onclick="clickMe('on')">On</button>
+        <button onclick="clickMe('off')">Off</button>
+    </div>
+    
+    <script>
+
+    </script>
+</body>
+</html>
